@@ -1,0 +1,6 @@
+Name: Onazi Isaac
+Matric Number: 22CG031934
+Machine Learning Algorithm Used: Logistic Regression
+Model Persistence Method Used: Joblib
+Live URL of the hosted application:
+GitHub Repository Link: https://github.com/I-Onazi/BreastCancer_Project_ISAAC_22CG031934
